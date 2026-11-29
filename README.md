@@ -126,7 +126,7 @@ levels:
 | nodiac | strips accents and the Cypriot breve (`τζ̆` → `τζ`) |
 | phonetic | merges homophone spellings (ι/η/υ/ει/οι, ο/ω, αι/ε). Diagnostic only |
 
-`basic` is the headline number. Tests: `pytest`.
+`basic` is the headline number. The scoring and data code has unit tests; run them with `pytest`.
 
 ## Acknowledgements
 
